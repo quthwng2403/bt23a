@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Kiểm Tra Tốc Độ Phản Xạ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="game-container">
+        <h1 class="game-title">GAME KIỂM TRA TỐC ĐỘ PHẢN XẠ</h1>
+
+        <!-- Khu vực chọn hoặc nhập thời gian chơi tùy chọn -->
+        <div class="time-setting-bar">
+            <label for="time-input">Thời gian chơi (giây):</label>
+            <input type="number" id="time-input" value="30" min="5" max="300">
+            <div class="preset-buttons">
+                <button type="button" class="preset-btn" data-time="10">10s</button>
+                <button type="button" class="preset-btn" data-time="30">30s</button>
+                <button type="button" class="preset-btn" data-time="60">60s</button>
+            </div>
+        </div>
+
+        <!-- Thanh hiển thị điểm số và thời gian đếm ngược -->
+        <div class="info-bar">
+            <div class="info-box">
+                <span class="info-label">Điểm số (Score):</span>
+                <span id="score" class="info-value">0</span>
+            </div>
+            <div class="info-box">
+                <span class="info-label">Thời gian (Time):</span>
+                <span id="time" class="info-value">30</span>s
+            </div>
+        </div>
+
+        <!-- Khu vực chơi game có ID là arena -->
+        <div id="arena">
+            <!-- Khu vực hiển thị kết quả khi kết thúc trò chơi -->
+            <div id="game-over-screen" class="hidden">
+                <h2>Trò chơi kết thúc!</h2>
+                <p>Tổng số điểm bạn đạt được: <strong id="final-score">0</strong></p>
+            </div>
+        </div>
+
+        <!-- Nhóm các nút chức năng -->
+        <div class="controls-bar">
+            <button id="start-btn" class="btn btn-primary">Bắt đầu trò chơi</button>
+            <button id="bg-btn" class="btn btn-secondary">Đổi màu nền trò chơi</button>
+            <button id="player-btn" class="btn btn-info">Người chơi</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
